@@ -1,0 +1,294 @@
+// 1450px
+@include xxxxlg-xxxxxlg {
+  h1,
+  h2 {
+    font-size: 50px;
+  }
+  h3 {
+    font-size: 60px;
+    &.big {
+      font-size: 70px;
+    }
+  }
+  @include shipping-xxxxlg-xxxxxlg;
+}
+// 1380px
+@include xxxlg-xxxxlg {
+  @include hero-xxxlg-xxxxlg;
+  @include features-xxxlg-xxxxlg;
+  @include risk-xxxlg-xxxxlg;
+}
+// 1250px
+@include xlg-xxlg-extra {
+  @include hero-xlg-xxlg-extra;
+}
+// 1180px
+@include xlg-xxlg {
+  .auto__container {
+    padding: 0 30px;
+  }
+  h1,
+  h2 {
+    font-size: 45px;
+  }
+  h3 {
+    font-size: 50px;
+    &.big {
+      font-size: 60px;
+    }
+  }
+  h4 {
+    font-size: 32px;
+  }
+  h5 {
+    font-size: 20px;
+    &.big {
+      font-size: 25px;
+    }
+  }
+  p {
+    font-size: 16px;
+    line-height: 24px;
+    &.lg {
+      font-size: 22px;
+      line-height: 133%;
+    }
+    &.sm {
+      font-size: 14px;
+      line-height: 22px;
+    }
+  }
+  body {
+    font-size: 16px;
+    line-height: 24px;
+  }
+  @include hero-xlg-xxlg;
+  @include bonus-xlg-xxlg;
+  @include pricing-xlg-xxlg;
+  @include shipping-xlg-xxlg;
+  @include features-xlg-xxlg;
+  @include reviews-xlg-xxlg;
+}
+// 1024px
+@include lg-xlg {
+  ::-webkit-scrollbar {
+    display: none;
+  }
+  h1,
+  h2 {
+    font-size: 40px;
+  }
+  h3 {
+    font-size: 45px;
+    &.big {
+      font-size: 50px;
+    }
+  }
+  .main {
+    padding-top: 71.63px;
+  }
+  .button {
+    font-size: 14px;
+    padding: 17px 32px;
+    &.sm {
+      padding: 15px 40px;
+    }
+  }
+  .video {
+    border-radius: 18px;
+    &__wrapper {
+      padding: 15px;
+      &::before {
+        border-radius: 18px;
+      }
+    }
+    &__play {
+      width: 100px;
+      height: 100px;
+      span {
+        width: 70%;
+        height: 70%;
+      }
+    }
+  }
+  @include header-lg-xlg;
+  @include nav-lg-xlg;
+  @include hero-lg-xlg;
+  @include pricing-lg-xlg;
+  @include features-lg-xlg;
+  @include reference-lg-xlg;
+  @include warranty-lg-xlg;
+  @include risk-lg-xlg;
+}
+// 930px
+@include md-lg {
+  h1,
+  h2 {
+    font-size: 35px;
+  }
+  h3 {
+    font-size: 40px;
+  }
+  h6 {
+    &.sup {
+      font-size: 16px;
+      margin-bottom: 20px;
+      padding: 8px 15px;
+    }
+  }
+  .anchor {
+    top: -60px;
+  }
+  @include hero-md-lg;
+  @include claim-md-lg;
+  @include reviews-md-lg;
+  @include faq-md-lg;
+  @include footer-md-lg;
+}
+// 840px
+@include md-lg-extra {
+  @include hero-md-lg-extra;
+  @include bonus-md-lg-extra;
+  @include shipping-md-lg-extra;
+  @include features-md-lg-extra;
+}
+// 750px
+@include sm-md {
+  .auto__container {
+    padding: 0 20px;
+  }
+  h1,
+  h2 {
+    font-size: 30px;
+  }
+  h3 {
+    font-size: 32px;
+    &.big {
+      font-size: 45px;
+    }
+  }
+  h4 {
+    font-size: 25px;
+  }
+  h5 {
+    font-size: 18px;
+    &.big {
+      font-size: 20px;
+    }
+  }
+  p {
+    &.lg {
+      font-size: 18px;
+    }
+  }
+  .video {
+    border-radius: 12px;
+    &__wrapper {
+      padding: 10px;
+      &::before {
+        border-radius: 12px;
+      }
+    }
+    &__play {
+      width: 60px;
+      height: 60px;
+    }
+  }
+  @include hero-sm-md;
+}
+// 650px
+@include sm-md-extra {
+  @include hero-sm-md-extra;
+  @include features-sm-md-extra;
+  @include reference-sm-md-extra;
+  @include risk-sm-md-extra;
+}
+// 540px
+@include xsm-sm {
+  h1,
+  h2 {
+    font-size: 24px;
+  }
+  h3 {
+    font-size: 28px;
+    &.big {
+      font-size: 40px;
+    }
+  }
+  h4 {
+    font-size: 20px;
+  }
+  h6 {
+    &.sup {
+      font-size: 14px;
+      margin-bottom: 20px;
+      padding: 8px 15px;
+    }
+  }
+  .main {
+    padding-top: 64.72px;
+  }
+  .video {
+    border-radius: 10px;
+    padding-bottom: 56%;
+    &__wrapper {
+      padding: 6px;
+      &::before {
+        border-radius: 10px;
+      }
+    }
+    &__play {
+      width: 40px;
+      height: 40px;
+    }
+  }
+  @include header-xsm-sm;
+  @include nav-xsm-sm;
+  @include hero-xsm-sm;
+  @include claim-xsm-sm;
+  @include pricing-xsm-sm;
+  @include warranty-xsm-sm;
+  @include bonus-xsm-sm;
+  @include reviews-xsm-sm;
+  @include faq-xsm-sm;
+  @include footer-xsm-sm;
+}
+// 440px
+@include xxsm-xsm {
+  h1,
+  h2 {
+    font-size: 22px;
+  }
+  h3 {
+    font-size: 24px;
+    &.big {
+      font-size: 35px;
+    }
+  }
+  h4 {
+    font-size: 17px;
+  }
+  p {
+    font-size: 14px;
+    line-height: 22px;
+    &.lg {
+      font-size: 16px;
+      line-height: 133%;
+    }
+    &.sm {
+      font-size: 13px;
+      line-height: 20px;
+    }
+  }
+  body {
+    font-size: 16px;
+    line-height: 24px;
+  }
+  @include hero-xxsm-xsm;
+}
+// 380px
+@include xxxsm-xxsm {
+  .auto__container {
+    padding: 0 15px;
+  }
+}

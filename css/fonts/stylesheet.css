@@ -1,0 +1,50 @@
+@font-face {
+  font-family: "Gordita";
+  src: url("Gordita-Bold.woff2") format("woff2"),
+    url("Gordita-Bold.woff") format("woff");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Gordita";
+  src: url("Gordita-Medium.woff2") format("woff2"),
+    url("Gordita-Medium.woff") format("woff");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Gordita";
+  src: url("Gordita-Regular.woff2") format("woff2"),
+    url("Gordita-Regular.woff") format("woff");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "HvDTrial Brandon Text";
+  src: url("HvDTrial_BrandonText-Black.woff2") format("woff2"),
+    url("HvDTrial_BrandonText-Black.woff") format("woff");
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "HvDTrial Brandon Text";
+  src: url("HvDTrial_BrandonText-Bold.woff2") format("woff2"),
+    url("HvDTrial_BrandonText-Bold.woff") format("woff");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "HvDTrial Brandon Text";
+  src: url("HvDTrial_BrandonText-Regular.woff2") format("woff2"),
+    url("HvDTrial_BrandonText-Regular.woff") format("woff");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
